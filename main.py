@@ -1,3 +1,5 @@
+#source: https://github.com/namnc-vn/rpn_algorithm
+
 import re
 
 def infix_to_postfix(expression):
@@ -54,6 +56,6 @@ def eval_rpn(tokens):
     
     return stack[0]
 
-
+print("Source: https://github.com/namnc-vn/rpn_algorithm")
 expr = str(input())
 print(eval_rpn(infix_to_postfix(expr)))
